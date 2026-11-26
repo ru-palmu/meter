@@ -219,11 +219,12 @@ function __makeAllMeterStr(a, b) {
   }
 
   let is_end = false;
+  const is_one = (format == "short" || format == "short2");
   checkboxes.forEach(checkbox => {
     const target = checkbox.value;
     const score = a[target];
     const coin = score2coin(score, b, 'normal');
-	if (format == "short" && coin == 0 || is_end) {
+	if (is_one && coin == 0 || is_end) {
 		return ;
 	}
 	let s = __resultMeterStr(b, score, coin, target, false);
@@ -235,7 +236,7 @@ function __makeAllMeterStr(a, b) {
     }
 	str += sep + s;
 
-	if (format == "short") {
+	if (is_one) {
 		is_end = true;
 	}
   });
@@ -256,6 +257,8 @@ function __resultMeterStr(score, goal, coin, point, prefix) {
     }
   } else if (format === 'short') {  // 一言コメント用
     return `${score}→🎁${coin}`;
+  } else if (format === 'short2') {  // 一言コメント用
+    return `🎁${coin} /${formatPalmu(goal)}`;
   } else if (format === 'simple') {
     if (point == "g") {
       return `🎁 ${coin.toLocaleString()}  (⤴${score.toLocaleString()} / ${formatPalmu(goal)})`;
