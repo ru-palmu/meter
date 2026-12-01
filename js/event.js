@@ -2,6 +2,7 @@
 // イベントデータ
 const EVENT_ITEM = [
 	{"value": "TB", "text": "トプバナ", "long": "トップバナー"},
+	{"value": "LD", "text": "ライロド", "long": "ライバーロードチャレンジ"},
 	{"value": "GoS", "text": "登竜門"},
 	{"value": "HYA", "text": "ハフアニ", "long": "ハーフイヤーアニバーサリー"},
 	{"value": "1YA", "text": "１周年", "long": "デビュー１周年"},
