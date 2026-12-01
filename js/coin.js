@@ -224,7 +224,7 @@ function __makeAllMeterStr(a, b) {
     const target = checkbox.value;
     const score = a[target];
     const coin = score2coin(score, b, 'normal');
-	if (is_one && coin == 0 || is_end) {
+	if (coin == 0 || is_end) {
 		return ;
 	}
 	let s = __resultMeterStr(b, score, coin, target, false);
