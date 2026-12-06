@@ -258,7 +258,7 @@ function __resultMeterStr(score, goal, coin, point, prefix) {
   } else if (format === 'short') {  // 一言コメント用
     return `${score}→🎁${coin}`;
   } else if (format === 'short2') {  // 一言コメント用
-    return `🎁${coin} /${formatPalmu(goal)}`;
+    return `🎁${coin.toLocaleString()}/${formatPalmu(goal)}`;
   } else if (format === 'simple') {
     if (point == "g") {
       return `🎁 ${coin.toLocaleString()}  (⤴${score.toLocaleString()} / ${formatPalmu(goal)})`;
