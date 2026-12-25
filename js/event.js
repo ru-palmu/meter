@@ -9,7 +9,8 @@ const EVENT_ITEM = [
 	{"value": "FB", "text": "バッジ", "long": "ファンバッジ"},
 	{"value": "BD", "text": "誕生日"},
 	{"value": "GFT", "text": "オリギフ", "long": "オリジナルギフト"},
-	{"value": "ALL", "text": "大型"},
+	{"value": "AUT", "text": "強制参加"},
+	{"value": "MAJ", "text": "大型"},
 	{"value": "ETC", "text": "その他"},
 ];
 const EVENT_DIC = {}
